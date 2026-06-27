@@ -1,0 +1,15 @@
+modal
+langgraph
+langchain-core
+pydantic
+transformers
+torch
+accelerate
+bitsandbytes
+peft
+trl
+datasets
+sqlalchemy
+psycopg2-binary
+fastapi
+pydantic
